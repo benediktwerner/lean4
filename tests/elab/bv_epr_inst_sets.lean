@@ -96,8 +96,8 @@ a = α₀
 b = α₁
 p c = False
 c = α₂
-p b = True
 r a c = False
+p b = True
 -/
 #guard_msgs in
 example (α : Type) (a b c : α) (p : α → Prop) (r : α → α → Prop) (h1 : ∀ x y, r x y → p y ∨ x = y)
@@ -111,10 +111,9 @@ a = α₀
 b = α₁
 p c = False
 c = α₂
-r b a = False
-p a = False
-p b = True
 r b c = False
+r a c = False
+p b = True
 -/
 #guard_msgs in
 example (α : Type) (a b c : α) (p : α → Prop) (r : α → α → Prop) (h1 : ∀ x y, r x y → p y ∨ x = y)
